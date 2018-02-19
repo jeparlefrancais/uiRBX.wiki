@@ -4,3 +4,4 @@
   * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/Dialogs)
 * API
   * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/API-Dialogs)
+  * [GetAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/API-GetAnimation)
