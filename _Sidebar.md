@@ -1,6 +1,6 @@
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Home](https://github.com/jeparlefrancais/uiRBX/wiki/Home)
 * How it works
-  * [Build](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Build)
-  * [Dialogs](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Dialogs)
+  * [Build](https://github.com/jeparlefrancais/uiRBX/wiki/Build)
+  * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/Dialogs)
 * API
-  * [Dialogs](https://github.com/adriantanasa/github-wiki-sidebar/wiki/DialogsAPI)
+  * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/DialogsAPI)
