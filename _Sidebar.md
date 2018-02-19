@@ -4,5 +4,7 @@
   * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/Dialogs)
 * API
   * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/API-Dialogs)
-  * [GetAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/API-GetAnimation)
-  * [SetHoverAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/API-SetHoverAnimation)
+  * Utils
+    * [GetAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/API-GetAnimation)
+    * [SetHoverAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/API-SetHoverAnimation)
+    * [Create](https://github.com/jeparlefrancais/uiRBX/wiki/API-Create)
