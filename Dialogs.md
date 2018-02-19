@@ -1,8 +1,8 @@
-To use the dialogs, require the [Dialogs](https://github.com/jeparlefrancais/uiRBX/tree/master/src/Dialogs/Dialogs.lua) file. You will then be able to call any dialogs in the [DialogClasses](https://github.com/jeparlefrancais/uiRBX/tree/master/src/Dialogs/DialogClasses).
+To use the dialogs, require the [Dialogs](https://github.com/jeparlefrancais/uiRBX/tree/master/src/Dialogs/Dialogs.lua) module. You will then be able to call any dialogs in the [DialogClasses](https://github.com/jeparlefrancais/uiRBX/tree/master/src/Dialogs/DialogClasses).
 
 Example:
 ```lua
-local Dialogs = require(DialogFile)
+local Dialogs = require(DialogModule)
 
 local result = Dialogs.SelectFont('Select a Font')
 
