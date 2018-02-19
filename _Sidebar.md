@@ -3,4 +3,4 @@
   * [Build](https://github.com/jeparlefrancais/uiRBX/wiki/Build)
   * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/Dialogs)
 * API
-  * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/DialogsAPI)
+  * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/API-Dialogs)
