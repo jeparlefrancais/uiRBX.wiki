@@ -7,8 +7,8 @@
   * [Dialogs](https://github.com/jeparlefrancais/uiRBX/wiki/API-Dialogs)
   * DialogClasses
 * UI
-  * CreateGui
+  * [CreateGui](https://github.com/jeparlefrancais/uiRBX/wiki/CreateGui)
   * Utils
-    * [GetAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/API-GetAnimation)
-    * [SetHoverAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/API-SetHoverAnimation)
-    * [Create](https://github.com/jeparlefrancais/uiRBX/wiki/API-Create)
+    * [GetAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/GetAnimation)
+    * [SetHoverAnimation](https://github.com/jeparlefrancais/uiRBX/wiki/SetHoverAnimation)
+    * [Create](https://github.com/jeparlefrancais/uiRBX/wiki/Create)
