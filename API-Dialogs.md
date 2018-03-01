@@ -21,3 +21,7 @@ Creates a dialog with the given title and generates a list of `EnumItem` from th
 ### SelectFont(`string title`)
 ##### Return: `EnumItem` or `nil`
 Creates a dialog with the given title and generates a list of `Font` given by `Enum.Font:GetEnumItems()`. Every text button has the corresponding font. If a user press *Cancel* button, it returns `nil`. Otherwise, it returns the selected `Font`.
+
+### AnchorPoint(`string title`)
+##### Return: `Vector2` or `nil`
+Creates a dialog with the given title and shows a 3x3 grid. If a user press *Cancel* button, it returns `nil`. Otherwise it returns the AnchorPoint from the selected button ((0, 0), (0.5, 0), (1, 0), (0, 0.5), ...).
